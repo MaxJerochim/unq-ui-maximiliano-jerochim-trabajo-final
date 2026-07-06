@@ -111,3 +111,66 @@ body {
 h2 {
   color: rgba(255, 255, 255, 0.85);
 }
+
+.closeButton {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  background: transparent;
+  border: none;
+  color: red;
+  font-size: 1.8rem;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.closeButton:hover {
+  transform: scale(1.2);
+}
+
+.gameOverBox {
+  position: relative;
+  background: rgba(0,0,0,0.85);
+  padding: 40px;
+  border-radius: 20px;
+  border: 2px solid #ffcc00;
+  box-shadow: 0 0 40px #ff00cc;
+  text-align: center;
+  font-family: 'Bungee Shade', cursive;
+  animation: pop 0.4s ease;
+}
+
+.restartButton {
+  margin-top: 25px;
+  padding: 12px 28px;
+  border: none;
+  border-radius: 10px;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  background: #ffcc00;
+  color: black;
+  transition: 0.2s;
+}
+
+.restartButton:hover {
+  transform: scale(1.05);
+}
+
+.playAgainButton {
+  width: 100%;
+  margin-top: 20px;
+  padding: 15px;
+  font-size: 1.1rem;
+  font-weight: bold;
+  border: none;
+  border-radius: 12px;
+  cursor: pointer;
+  background: #ffcc00;
+  color: black;
+  transition: 0.2s;
+}
+
+.playAgainButton:hover {
+  transform: scale(1.03);
+}
